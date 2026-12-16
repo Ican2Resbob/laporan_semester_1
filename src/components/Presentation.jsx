@@ -120,6 +120,7 @@ export default function Presentation() {
 
       <div className="deck-vignette" />
       <div className="deck-grain" />
+      <div className="deck-soft-glow" aria-hidden="true" />
       <div className="deck-orbs" aria-hidden="true">
         <div className="deck-orb a" />
         <div className="deck-orb b" />

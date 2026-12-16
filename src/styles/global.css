@@ -12,6 +12,9 @@
   --sky-faint: rgba(196, 248, 255, 0.28);
   --line: rgba(196, 248, 255, 0.35);
   --glow: rgba(15, 75, 112, 0.45);
+  --white-soft: rgba(255, 255, 255, 0.25);
+  --white-faint: rgba(255, 255, 255, 0.1);
+  --cream: rgba(255, 253, 240, 0.15);
   --serif: "Georgia", "Times New Roman", serif;
   --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
@@ -73,6 +76,31 @@ body,
     rgba(196, 248, 255, 0.18) 2px 3px
   );
   mix-blend-mode: soft-light;
+}
+
+/* Soft white gradient glows for elegant accent */
+.deck-soft-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background-image:
+    radial-gradient(ellipse at 20% 30%, var(--white-soft), transparent 40%),
+    radial-gradient(ellipse at 80% 70%, var(--cream), transparent 40%),
+    radial-gradient(ellipse at 50% 10%, var(--white-faint), transparent 35%);
+  mix-blend-mode: soft-light;
+  animation: soft-glow-drift 12s ease-in-out infinite alternate;
+}
+
+@keyframes soft-glow-drift {
+  from {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.6;
+  }
+  to {
+    transform: translate(40px, -30px) scale(1.05);
+    opacity: 0.9;
+  }
 }
 
 /* ---------- Ambient background orbs ---------- */
