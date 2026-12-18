@@ -38,7 +38,13 @@ export default function SlideOpening() {
           <img
             src={student.logo}
             alt="AIS logo"
-            style={{ width: "48px", height: "auto", display: "block" }}
+            style={{
+              width: "48px",
+              height: "34px",
+              objectFit: "cover",
+              objectPosition: "center",
+              display: "block",
+            }}
           />
         </div>
       </motion.div>
