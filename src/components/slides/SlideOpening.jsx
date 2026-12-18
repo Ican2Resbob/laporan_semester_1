@@ -31,6 +31,8 @@ export default function SlideOpening() {
           style={{
             padding: "0.35rem 0.55rem",
             boxShadow: "none",
+            marginTop: "0.6rem",
+            marginBottom: "0.6rem",
           }}
         >
           <img
