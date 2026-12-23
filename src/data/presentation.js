@@ -12,21 +12,19 @@ export const student = {
 
 // --------------------------------------------
 // SLIDE 02 — ACADEMIC REPORT
-// Ganti subject / grade / insight dengan data asli.
-// Tepat 11 baris sesuai struktur rapor.
+// Data nilai akademik: Subject dan Score saja.
 // --------------------------------------------
 export const grades = [
-  { subject: "Subject 1", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 2", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 3", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 4", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 5", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 6", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 7", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 8", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 9", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 10", grade: "--", insight: "Insight singkat (opsional)" },
-  { subject: "Subject 11", grade: "--", insight: "Insight singkat (opsional)" },
+  { subject: "Vocational Studies", score: 85 },
+  { subject: "English", score: 95 },
+  { subject: "Arabic", score: 80 },
+  { subject: "Indonesian Language", score: 78 },
+  { subject: "Islamic Education", score: 84 },
+  { subject: "Civics Education", score: 88 },
+  { subject: "Arts and Culture", score: 83 },
+  { subject: "Physical Education", score: 88 },
+  { subject: "Mathematics", score: 75 },
+  { subject: "Informatics", score: 90 },
 ];
 
 // --------------------------------------------

@@ -3,6 +3,10 @@ import SectionHeader from "../SectionHeader";
 import { grades } from "../../data/presentation";
 
 export default function SlideGrades() {
+  const totalScore = grades.reduce((sum, g) => sum + g.score, 0);
+  const averageScore = (totalScore / grades.length).toFixed(1);
+  const numberOfSubjects = grades.length;
+
   return (
     <>
       <div className="slide-motif slide-motif-base" aria-hidden="true" />
@@ -14,26 +18,43 @@ export default function SlideGrades() {
           </>
         }
       />
-      <div className="grade-grid">
-        {grades.map((g, i) => (
-          <motion.div
-            className="grade-card"
-            key={i}
-            initial={{ opacity: 0, y: 30, rotate: i % 2 ? 1.2 : -1.2 }}
-            animate={{ opacity: 1, y: 0, rotate: 0 }}
-            transition={{
-              duration: 0.6,
-              delay: 0.45 + i * 0.07,
-              ease: [0.22, 1, 0.36, 1],
-            }}
-          >
-            <span className="g-index">{String(i + 1).padStart(2, "0")}</span>
-            <div className="g-subject">{g.subject}</div>
-            <div className="g-grade">{g.grade}</div>
-            <div className="g-insight">{g.insight}</div>
-          </motion.div>
-        ))}
-      </div>
+      <motion.div
+        className="grades-table-wrapper"
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <table className="grades-table">
+          <thead>
+            <tr>
+              <th className="th-subject">Subject</th>
+              <th className="th-score">Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            {grades.map((g, i) => (
+              <tr key={i} className="grade-row">
+                <td className="td-subject">{g.subject}</td>
+                <td className="td-score">{g.score}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <div className="grades-summary">
+          <div className="summary-item">
+            <span className="summary-label">Total Score</span>
+            <span className="summary-value">{totalScore}</span>
+          </div>
+          <div className="summary-item">
+            <span className="summary-label">Average Score</span>
+            <span className="summary-value">{averageScore}</span>
+          </div>
+          <div className="summary-item">
+            <span className="summary-label">Number of Subjects</span>
+            <span className="summary-value">{numberOfSubjects}</span>
+          </div>
+        </div>
+      </motion.div>
     </>
   );
 }
