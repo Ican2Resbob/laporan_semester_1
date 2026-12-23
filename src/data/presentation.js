@@ -78,7 +78,7 @@ export const leadership = [
 ];
 
 export const growthQuote =
-  '"Being good at one thing is valuable, but being good at many things is even better."';
+  "You already know what to do, you're just negotiating with comfort.";
 
 // --------------------------------------------
 // SLIDE 06 — BEYOND THE CLASSROOM
